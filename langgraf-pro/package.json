@@ -1,0 +1,24 @@
+{
+  "name": "langgraf-pro",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^1.0.6",
+    "@langchain/groq": "^1.0.1",
+    "@langchain/langgraph": "^1.0.2",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "langchain": "^1.0.6"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
